@@ -1,0 +1,14 @@
+# Dependency directories
+node_modules/
+__pycache__/
+
+# Environment Variables
+.env
+
+# IDEs
+.vscode/
+.idea/
+
+# OS specific
+.DS_Store
+Thumbs.db
